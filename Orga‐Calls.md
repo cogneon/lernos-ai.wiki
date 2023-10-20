@@ -4,4 +4,4 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
 - Kurzer Recap zur Github-Einführung (Haben alle Zugriff, habt ihr mal probiert?)
 - Aus Benchlearning Projekt 2023 (s.a. [Blog](https://www.telekom.com/de/blog/konzern/artikel/wie-ich-unseren-promptathon-erlebte-1049068))
 - [AI for Everyone Kurs](https://www.coursera.org/learn/ai-for-everyone) von Andrew Ng
-- AUfgabenverteilung: wer schreibt, erstellt, konzipiert was? -> Github Issues
+- AUfgabenverteilung: wer schreibt, erstellt, konzipiert was? -> [Github Issues](https://github.com/cogneon/lernos-ai/issues)
