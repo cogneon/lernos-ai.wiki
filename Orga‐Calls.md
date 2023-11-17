@@ -2,6 +2,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
 
 # 17.11.2023
 - Kann sich jemand vorstellen, langfristig Maintainer des Leitfadens zu sein?
+- AI Kompass Kartenspiel - was für Woche 1?
 - Idee Reddit-artiges Tool (statt Discord-Kanal) als dauerhaften Ort zum Links sammeln/bewerten: https://links.cogneon.io/c/artint, unter @artint@links.cogneon.io kann man dem Board im Fediverse folgen - Diskussion (Simon)
 - Mögliche Synergien mit der Entwicklungspartnerschaft St. Gallen (Ute)
 - Issues/Kapitel durchgehen, Feedback zu Inhalten geben
