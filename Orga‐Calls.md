@@ -4,6 +4,8 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
 - Idee Reddit-artiges Tool (statt Discord-Kanal) als dauerhaften Ort zum Links sammeln/bewerten: https://links.cogneon.io/c/artint - Diskussion (Simon)
 - Mögliche Synergien mit der Entwicklungspartnerschaft St. Gallen (Ute)
 - Issues/Kapitel durchgehen, Feedback zu Inhalten geben
+   - Kurze Vorstellung des Inhalts
+   - Wer mag kann sagen, was gefällt und was er/sie anders machen würde (keine Diskussion)
 
 # 03.11.2023
 - Issues durchgehen (was ist erledigt? wo hakt es noch?)
