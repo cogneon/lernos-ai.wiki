@@ -1,5 +1,9 @@
 Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon.de/t/ein-lernos-leitfaden-zu-kuenstlicher-intelligenz-in-der-praxis-von-wissensarbeiter-innen/3872). Ab dem 20.10. machen wir die Agenden hier im Wiki.
 
+# 17.11.2023
+- Idee Reddit-artiges Tool (statt Discord-Kanal) als dauerhaften Ort zum Links sammeln/bewerten: https://links.cogneon.io/c/artint - Diskussion
+- Issues/Kapitel durchgehen, Feedback zu Inhalten geben
+
 # 03.11.2023
 - Issues durchgehen (was ist erledigt? wo hakt es noch?)
 - Vorschlag: [Pad](https://pad.cogneon.io/p/lernos-ai-links) zum Sammeln/Priorisieren der "Weiterführenden Informationen"
