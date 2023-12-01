@@ -1,5 +1,12 @@
 Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon.de/t/ein-lernos-leitfaden-zu-kuenstlicher-intelligenz-in-der-praxis-von-wissensarbeiter-innen/3872). Ab dem 20.10. machen wir die Agenden hier im Wiki.
 
+# 01.12.2023
+- Issues/Kapitel durchgehen, Feedback zu Inhalten geben, nach einer Kurzform der Methode "Writers Workshop":
+   - Voraussetzung: alle haben die Inhalte VORAB schon gelesen
+   - Der/die Autor:innen stellen ihren Inhalt kurz vor, Teile können gelesen werden, aber nicht alles
+   - Postitives Feedback: was gefällt? was soll auf jeden Fall beibehalten werden?
+   - Vorschläge zur Verbesserung: was könnten der/die Autor:innen verbessern? (Entscheidung liegt dann aber bei ihnen)
+
 # 17.11.2023
 - Kann sich jemand vorstellen, langfristig Maintainer des Leitfadens zu sein?
 - AI Kompass Kartenspiel - was für Woche 1?
