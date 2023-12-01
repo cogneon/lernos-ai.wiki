@@ -2,7 +2,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
 
 # 01.12.2023
 - Issues/Kapitel durchgehen, Feedback zu Inhalten geben, nach einer Kurzform der Methode "Writers Workshop":
-   - Voraussetzung: alle haben die Inhalte VORAB schon gelesen
+   - Voraussetzung: alle haben die Inhalte VORAB schon gelesen (Kommentare zum jeweiligen Issue schreiben)
    - Der/die Autor:innen stellen ihren Inhalt kurz vor, Teile können gelesen werden, aber nicht alles
    - Postitives Feedback: was gefällt? was soll auf jeden Fall beibehalten werden?
    - Vorschläge zur Verbesserung: was könnten der/die Autor:innen verbessern? (Entscheidung liegt dann aber bei ihnen)
