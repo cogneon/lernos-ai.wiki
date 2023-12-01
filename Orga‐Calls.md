@@ -6,6 +6,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
    - Der/die Autor:innen stellen ihren Inhalt kurz vor, Teile können gelesen werden, aber nicht alles
    - Postitives Feedback: was gefällt? was soll auf jeden Fall beibehalten werden?
    - Vorschläge zur Verbesserung: was könnten der/die Autor:innen verbessern? (Entscheidung liegt dann aber bei ihnen)
+- lernOS KI MOOC (6.5.-21.6.)
 
 # 17.11.2023
 - Kann sich jemand vorstellen, langfristig Maintainer des Leitfadens zu sein?
