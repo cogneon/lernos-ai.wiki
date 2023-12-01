@@ -1,6 +1,7 @@
 Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon.de/t/ein-lernos-leitfaden-zu-kuenstlicher-intelligenz-in-der-praxis-von-wissensarbeiter-innen/3872). Ab dem 20.10. machen wir die Agenden hier im Wiki.
 
 # 01.12.2023
+- Neues von der Ignite ([CONNECT-Beitrag](https://community.cogneon.de/t/microsoft-ignite-2023-relive/3922))
 - Issues/Kapitel durchgehen, Feedback zu Inhalten geben, nach einer Kurzform der Methode "Writers Workshop":
    - Voraussetzung: alle haben die Inhalte VORAB schon gelesen (Kommentare zum jeweiligen Issue schreiben)
    - Der/die Autor:innen stellen ihren Inhalt kurz vor, Teile können gelesen werden, aber nicht alles
