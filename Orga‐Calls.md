@@ -5,7 +5,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
 - Folien von Christoph vom Barcamp Weiterbildung
 - Was sind die größten offenen Baustellen?
    - Geschichte der KI: Bild?
-   - KI vs. Maschinelles Lernen: erstellen
+   - KI vs. Maschinelles Lernen: erstellen (Anmerkung Hans: Textvorschlag entstanden!)
    - Maschinelles vs. Menschliches Lernen: Vergleich Vogel/Flugzeug noch einfügen?
    - Neuronales Netzwerk: erstellen
    - KI Anwendungsfelder: Bild? (mit Bild aus Präsi Christoph mit "KI-Tools & Services" zu einem Kapitel zusammenführen?)
