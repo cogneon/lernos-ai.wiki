@@ -6,6 +6,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
 - Was sind die größten offenen Baustellen?
    - Geschichte der KI: Bild?
    - KI vs. Maschinelles Lernen: erstellen
+   - Maschinelles vs. Menschliches Lernen: Vergleich Vogel/Flugzeug noch einfügen?
    - Neuronales Netzwerk: erstellen
    - KI Anwendungsfelder: Bild? (mit Bild aus Präsi Christoph mit "KI-Tools & Services" zu einem Kapitel zusammenführen?)
    - KI-Modelle: Bild? Vielleicht Tabelle mit Lizenzen einfügen? Vielleicht Modelle Timeline [wie diese](https://www.fiddler.ai/blog/the-missing-link-in-generative-ai) einfügen (wäre ein cooler [Mermaid](https://mermaid.js.org/syntax/timeline.html)-Showcase)?
