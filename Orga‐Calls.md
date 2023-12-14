@@ -8,7 +8,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
    - KI vs. Maschinelles Lernen: erstellen
    - Neuronales Netzwerk: erstellen
    - KI Anwendungsfelder: Bild? (mit Bild aus Präsi Christoph mit "KI-Tools & Services" zu einem Kapitel zusammenführen?)
-   - KI-Modelle: Bild? Vielleicht Tabelle mit Lizenzen einfügen? Vielleicht Modelle Timeline [wie diese](https://www.fiddler.ai/blog/the-missing-link-in-generative-ai) einfügen?
+   - KI-Modelle: Bild? Vielleicht Tabelle mit Lizenzen einfügen? Vielleicht Modelle Timeline [wie diese](https://www.fiddler.ai/blog/the-missing-link-in-generative-ai) einfügen (wäre ein cooler [Mermaid](https://mermaid.js.org/syntax/timeline.html)-Showcase)?
    - KI & Gesellschaft: Liste der Felder oben für Übersichtlichkeit einfügen?
 
 # 01.12.2023
