@@ -7,7 +7,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
    - Geschichte der KI: Bild? -> Geschichte und AI/ML zu einem Kapitel zusammenführen
    - KI vs. Maschinelles Lernen: erstellen (Anmerkung Hans: Textvorschlag entstanden!)
    - Maschinelles vs. Menschliches Lernen (Menschlich nach vorn, und statt vs.): Vergleich Vogel/Flugzeug noch einfügen? Evtl. als erstes Kapitel vorziehen? Passt Titel und Einleitung dann? -> Simon sucht Quelle und postet auf Discord
-   - Neuronales Netzwerk: erstellen (Modelle-Kapitel danach)
+   - Neuronales Netzwerk: erstellen (Modelle-Kapitel danach); https://teachablemachine.withgoogle.com/
    - KI Anwendungsfelder: Bild? (mit Bild aus Präsi Christoph mit "KI-Tools & Services" zu einem Kapitel zusammenführen?) -> Nicht zusammenführen, aber Grafik in Anwendungsfelder und auf nächstes Kapitel hinweisen)
    - KI-Modelle: Bild? Vielleicht Tabelle mit Lizenzen einfügen? Vielleicht Modelle Timeline [wie diese](https://www.fiddler.ai/blog/the-missing-link-in-generative-ai) einfügen (wäre ein cooler [Mermaid](https://mermaid.js.org/syntax/timeline.html)-Showcase)? -> nicht Timeline, Versuch Abbildung auf 2 Feldermatrix (Lizenz/Offenheit, MMLU-Score)
    - KI & Gesellschaft: Liste der Felder oben für Übersichtlichkeit einfügen?
