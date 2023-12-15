@@ -2,7 +2,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
 
 # 15.12.2023
 - Ziel noch nicht erreicht, Fortsetzung bis Ende Q1/24?
-- Folien von Christoph vom Barcamp Weiterbildung
+- Folien von Christoph vom Barcamp Weiterbildung ([Scil Blog](https://www.scil.ch/chatgpt-co-als-persoenliche-assistenzsysteme-in-arbeits-lernwelten-rbbw-barcamp-12-12-23/))
 - Was sind die größten offenen Baustellen?
    - Geschichte der KI: Bild?
    - KI vs. Maschinelles Lernen: erstellen (Anmerkung Hans: Textvorschlag entstanden!)
