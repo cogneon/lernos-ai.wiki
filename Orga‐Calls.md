@@ -11,6 +11,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
    - KI Anwendungsfelder: Bild? (mit Bild aus Präsi Christoph mit "KI-Tools & Services" zu einem Kapitel zusammenführen?)
    - KI-Modelle: Bild? Vielleicht Tabelle mit Lizenzen einfügen? Vielleicht Modelle Timeline [wie diese](https://www.fiddler.ai/blog/the-missing-link-in-generative-ai) einfügen (wäre ein cooler [Mermaid](https://mermaid.js.org/syntax/timeline.html)-Showcase)?
    - KI & Gesellschaft: Liste der Felder oben für Übersichtlichkeit einfügen?
+   - Lernpfad: wann vollständig und wann in Kapitel teilen?
 
 # 01.12.2023
 - Neues von der Ignite ([CONNECT-Beitrag](https://community.cogneon.de/t/microsoft-ignite-2023-relive/3922))
