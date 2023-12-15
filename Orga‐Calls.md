@@ -1,17 +1,17 @@
 Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon.de/t/ein-lernos-leitfaden-zu-kuenstlicher-intelligenz-in-der-praxis-von-wissensarbeiter-innen/3872). Ab dem 20.10. machen wir die Agenden hier im Wiki.
 
 # 15.12.2023
-- Ziel noch nicht erreicht, Fortsetzung bis Ende Q1/24?
+- Ziel noch nicht erreicht, Fortsetzung bis Ende Q1/24? -> Ja
 - Folien von Christoph vom Barcamp Weiterbildung ([Scil Blog](https://www.scil.ch/chatgpt-co-als-persoenliche-assistenzsysteme-in-arbeits-lernwelten-rbbw-barcamp-12-12-23/))
 - Was sind die größten offenen Baustellen?
-   - Geschichte der KI: Bild?
+   - Geschichte der KI: Bild? -> Geschichte und AI/ML zu einem Kapitel zusammenführen
    - KI vs. Maschinelles Lernen: erstellen (Anmerkung Hans: Textvorschlag entstanden!)
-   - Maschinelles vs. Menschliches Lernen: Vergleich Vogel/Flugzeug noch einfügen?
-   - Neuronales Netzwerk: erstellen
-   - KI Anwendungsfelder: Bild? (mit Bild aus Präsi Christoph mit "KI-Tools & Services" zu einem Kapitel zusammenführen?)
-   - KI-Modelle: Bild? Vielleicht Tabelle mit Lizenzen einfügen? Vielleicht Modelle Timeline [wie diese](https://www.fiddler.ai/blog/the-missing-link-in-generative-ai) einfügen (wäre ein cooler [Mermaid](https://mermaid.js.org/syntax/timeline.html)-Showcase)?
+   - Maschinelles vs. Menschliches Lernen (Menschlich nach vorn, und statt vs.): Vergleich Vogel/Flugzeug noch einfügen? Evtl. als erstes Kapitel vorziehen? Passt Titel und Einleitung dann? -> Simon sucht Quelle und postet auf Discord
+   - Neuronales Netzwerk: erstellen (Modelle-Kapitel danach)
+   - KI Anwendungsfelder: Bild? (mit Bild aus Präsi Christoph mit "KI-Tools & Services" zu einem Kapitel zusammenführen?) -> Nicht zusammenführen, aber Grafik in Anwendungsfelder und auf nächstes Kapitel hinweisen)
+   - KI-Modelle: Bild? Vielleicht Tabelle mit Lizenzen einfügen? Vielleicht Modelle Timeline [wie diese](https://www.fiddler.ai/blog/the-missing-link-in-generative-ai) einfügen (wäre ein cooler [Mermaid](https://mermaid.js.org/syntax/timeline.html)-Showcase)? -> nicht Timeline, Versuch Abbildung auf 2 Feldermatrix (Lizenz/Offenheit, MMLU-Score)
    - KI & Gesellschaft: Liste der Felder oben für Übersichtlichkeit einfügen?
-   - Lernpfad: wann vollständig und wann in Kapitel teilen?
+   - Lernpfad: wann vollständig und wann in Kapitel teilen? -> Simon teilt auf
 
 # 01.12.2023
 - Neues von der Ignite ([CONNECT-Beitrag](https://community.cogneon.de/t/microsoft-ignite-2023-relive/3922))
