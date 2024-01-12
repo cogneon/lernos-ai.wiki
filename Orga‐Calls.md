@@ -1,5 +1,20 @@
 Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon.de/t/ein-lernos-leitfaden-zu-kuenstlicher-intelligenz-in-der-praxis-von-wissensarbeiter-innen/3872). Ab dem 20.10. machen wir die Agenden hier im Wiki.
 
+# 12.01.2024
+- Willkommen zurück, ein gutes und vor allem gesundes neues Jahr!
+- Für uns relevante Neuigkeiten?
+   - [ISO 42001:2023](https://www.iso.org/standard/81230.html) Artificial Intelligence Management System
+   - [37C3 Talks Kuration](https://community.cogneon.de/t/chaos-communication-congress-37c3-relive/3942) von Simon
+   - [DLD 2024]() hat KI als Schwerpunkt, Programm klingt interessant
+   - GPT-Store und ChatGPT für Teams gestartet (OpenAI)
+   - Deal NYT + OpenAI gescheitert, NYT reicht Klage ein (700 Mio.)
+   - Simon hat gestern ersten Chatbot mit Copilot Studio gebaut :-)
+- Status aller Kapitel durchsprechen und in den Issues abhaken
+- Sonstiges
+   - Kapitel Lernpfad: Links Kapitel x.y durch Kapitel TITEL und OHNE Link ersetzen (kann die Produktionskette nicht)
+   - Kapitel Lernpfad: Aufteilung in Einzelkapitel HEUTE Nachmittag (spricht was dagegen?)
+   - Kapitel Lernpfad: könnte noch etwas Prosa bei den einzelnen Katas gebrauchen?
+
 # 15.12.2023
 - Ziel noch nicht erreicht, Fortsetzung bis Ende Q1/24? -> Ja
 - Folien von Christoph vom Barcamp Weiterbildung ([Scil Blog](https://www.scil.ch/chatgpt-co-als-persoenliche-assistenzsysteme-in-arbeits-lernwelten-rbbw-barcamp-12-12-23/))
