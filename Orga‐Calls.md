@@ -10,6 +10,14 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
    - Deal NYT + OpenAI gescheitert, NYT reicht Klage ein (700 Mio.)
    - Simon hat gestern ersten Chatbot mit Copilot Studio gebaut :-)
 - Status aller Kapitel durchsprechen und in den Issues abhaken
+- Abbildung Lernpfad auf den lernOS KI MOOC ([Anmeldung](https://www.meetup.com/cogneon/events/297769514/))
+   - 06.05.: Auftaktwoche
+   - 13.05.: Themenwoche 1
+   - 20.05. NICHT (Feiertag)
+   - 03.06. Themenwoche 2
+   - 10.06.: Themenwoche 3
+   - 17.06.: Abschlusswoche
+   - 21.06.: Abschluss
 - Sonstiges
    - Kapitel Lernpfad: Links Kapitel x.y durch Kapitel TITEL und OHNE Link ersetzen (kann die Produktionskette nicht)
    - Kapitel Lernpfad: Aufteilung in Einzelkapitel HEUTE Nachmittag (spricht was dagegen?)
