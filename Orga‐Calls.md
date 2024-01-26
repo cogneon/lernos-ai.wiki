@@ -5,6 +5,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
 - Aufteilung Kapitel Lernpfad immer noch nicht passiert -> Simon macht heute
 - Status Inhalte
 - Kombiniertes Orga-Team [loscon24](https://cogneon.github.io/loscon24/)/Leitfaden-Team für den MOOC -> will da jemand mitmachen?
+- Forschen: png vs. webp in Leitfäden (aktuell: png)
 
 # 12.01.2024
 - Willkommen zurück, ein gutes und vor allem gesundes neues Jahr!
