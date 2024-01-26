@@ -1,8 +1,8 @@
 Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon.de/t/ein-lernos-leitfaden-zu-kuenstlicher-intelligenz-in-der-praxis-von-wissensarbeiter-innen/3872). Ab dem 20.10. machen wir die Agenden hier im Wiki.
 
 # 26.01.2024
-- CommunityManagementBot zum Community Leitfaden -> für KI Leitfaden auch machen?
-- Auteilung Kapitel Lernpfad immer noch nicht passiert
+- CommunityManagementBot zum Community Leitfaden -> für KI Leitfaden auch machen? JA :-) GPT (geht nur mit GPT+, schaffen wir auch eine Open-Source-Variante? Simon: [LlamaIndex](https://www.llamaindex.ai/), OpenRouter.ai, Stability LM, Simon D. HuggingFace) (Simon, Simon, ...)
+- Aufteilung Kapitel Lernpfad immer noch nicht passiert -> Simon macht heute
 - Status Inhalte
 - Kombiniertes Orga-Team [loscon24](https://cogneon.github.io/loscon24/)/Leitfaden-Team für den MOOC -> will da jemand mitmachen?
 
