@@ -1,5 +1,11 @@
 Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon.de/t/ein-lernos-leitfaden-zu-kuenstlicher-intelligenz-in-der-praxis-von-wissensarbeiter-innen/3872). Ab dem 20.10. machen wir die Agenden hier im Wiki.
 
+# 26.01.2024
+- CommunityManagementBot zum Community Leitfaden -> für KI Leitfaden auch machen?
+- Auteilung Kapitel Lernpfad immer noch nicht passiert
+- Status Inhalte
+- Kombiniertes Orga-Team [loscon24](https://cogneon.github.io/loscon24/)/Leitfaden-Team für den MOOC -> will da jemand mitmachen?
+
 # 12.01.2024
 - Willkommen zurück, ein gutes und vor allem gesundes neues Jahr!
 - Für uns relevante Neuigkeiten?
