@@ -13,6 +13,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
    - Wo einsortieren? (Nach Tools & Services)
 - Navigation: Überschriftsebene in Navi integrieren?
 - Offene Punkte:
+   - Text bei Midjourney anpassen (Webinterface+Discord, Hinweis auf POE raus?)
    - Neuronales Netzwerk (Simon)
 
 # 26.01.2024
