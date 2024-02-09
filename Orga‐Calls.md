@@ -8,7 +8,12 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
 - KI MOOC
    - Aufteilung Katas auf Wochen
    - Wer will in den 4 Themenwochen die Inputs machen? (ca. 15-20 Minuten/Woche)
-- Kapitel "Prompts erstellen" - Was ist "####Bereitstellen von Beispielen"?
+- Kapitel "Prompts erstellen"
+   - Was ist "####Bereitstellen von Beispielen"?
+   - Wo einsortieren? (Nach Tools & Services)
+- Navigation: Überschriftsebene in Navi integrieren?
+- Offene Punkte:
+   - Neuronales Netzwerk (Simon)
 
 # 26.01.2024
 - CommunityManagementBot zum Community Leitfaden -> für KI Leitfaden auch machen? JA :-) GPT (geht nur mit GPT+, schaffen wir auch eine Open-Source-Variante? Simon: [LlamaIndex](https://www.llamaindex.ai/), OpenRouter.ai, Stability LM, Simon D. HuggingFace) (Simon, Simon, ...)
