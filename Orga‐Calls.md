@@ -15,6 +15,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
 - Offene Punkte:
    - Text bei Midjourney anpassen (Webinterface+Discord, Hinweis auf POE raus?)
    - Neuronales Netzwerk (Simon)
+   - Lernpfad visualisieren mit Sketchnote (Katrin) + Challenge im MOOC
 
 # 26.01.2024
 - CommunityManagementBot zum Community Leitfaden -> für KI Leitfaden auch machen? JA :-) GPT (geht nur mit GPT+, schaffen wir auch eine Open-Source-Variante? Simon: [LlamaIndex](https://www.llamaindex.ai/), OpenRouter.ai, Stability LM, Simon D. HuggingFace) (Simon, Simon, ...)
