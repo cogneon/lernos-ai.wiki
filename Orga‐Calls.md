@@ -1,5 +1,15 @@
 Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon.de/t/ein-lernos-leitfaden-zu-kuenstlicher-intelligenz-in-der-praxis-von-wissensarbeiter-innen/3872). Ab dem 20.10. machen wir die Agenden hier im Wiki.
 
+# 09.02.2024
+- Google Bard ist jetzt Gemini (Tool und Modell)
+- Aufteilung Lernpfad erfolgt
+   - Diskrepanz Woche 0-12 = 13 Wochen vs. Katas 0-11)
+   - Kata 6: Anwendungsfelder am eigenen "Arbeitsplatz" (neutralisieren?)
+- KI MOOC
+   - Aufteilung Katas auf Wochen
+   - Wer will in den 4 Themenwochen die Inputs machen? (ca. 15-20 Minuten/Woche)
+- Kapitel "Prompts erstellen" - Was ist "####Bereitstellen von Beispielen"?
+
 # 26.01.2024
 - CommunityManagementBot zum Community Leitfaden -> für KI Leitfaden auch machen? JA :-) GPT (geht nur mit GPT+, schaffen wir auch eine Open-Source-Variante? Simon: [LlamaIndex](https://www.llamaindex.ai/), OpenRouter.ai, Stability LM, Simon D. HuggingFace) (Simon, Simon, ...)
 - Aufteilung Kapitel Lernpfad immer noch nicht passiert -> Simon macht heute
