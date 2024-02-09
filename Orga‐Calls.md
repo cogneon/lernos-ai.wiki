@@ -11,7 +11,7 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
 - Kapitel "Prompts erstellen"
    - Was ist "####Bereitstellen von Beispielen"?
    - Wo einsortieren? (Nach Tools & Services) (Simon)
-- Navigation: Überschriftsebene in Navi integrieren?
+- Navigation: Überschriftsebene in Navi integrieren? -> ja, ausprobieren (wenn gut in Kernteam vorschlagen)
 - Offene Punkte:
    - Text bei Midjourney anpassen (Webinterface+Discord, Hinweis auf POE raus?)
    - Neuronales Netzwerk (Simon)
