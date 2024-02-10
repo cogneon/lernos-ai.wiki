@@ -10,11 +10,11 @@ Die Agenda von Kick-off und 6.10. stehen [auf CONNECT](https://community.cogneon
    - Wer will in den 4 Themenwochen die Inputs machen? (ca. 15-20 Minuten/Woche)
 - Kapitel "Prompts erstellen"
    - Was ist "####Bereitstellen von Beispielen"?
-   - Wo einsortieren? (Nach Tools & Services) (Simon)
+   - [X] Wo einsortieren? (Nach Tools & Services) (Simon)
 - Navigation: Überschriftsebene in Navi integrieren? -> ja, ausprobieren (wenn gut in Kernteam vorschlagen)
 - Offene Punkte:
    - [ ] Text bei Midjourney anpassen (Webinterface+Discord, Hinweis auf POE raus?)
-   - [ ] Neuronales Netzwerk (Simon)
+   - [X] Neuronales Netzwerk (Simon)
    - [ ] Lernpfad visualisieren mit Sketchnote (Katrin) + Challenge im MOOC
 
 # 26.01.2024
